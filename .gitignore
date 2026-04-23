@@ -1,0 +1,55 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── IDE / OS ──────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Secrets / credentials (belt-and-suspenders) ───────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem.local
+credentials.json
+secrets.yaml
+.aws/
+
+# ── Local data (do not commit raw datasets) ───────────────────────────────────
+data/
+*.csv
+*.parquet
+*.xlsx
+# Keep the requirements file even though its extension is .txt
+!requirements.txt
+
+# ── Model artifacts ───────────────────────────────────────────────────────────
+*.pkl
+*.joblib
+*.bin
+*.model
+
+# ── Streamlit ─────────────────────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
